@@ -1,4 +1,8 @@
-Pour l'analyse des résultats, je suggère d'utiliser Jupyter. La méthode est un peu complexe, mais cette méthode est très efficace. Elle permet d'analyser les résultats directement sur les serveurs, sans transfert de données, avec interface graphique. Voici la description sur le site de l'alliance: 
+Pour l'analyse des résultats, je suggère d'utiliser Jupyter. La méthode est un peu complexe, mais cette méthode est très efficace. Elle permet d'analyser les résultats directement sur les serveurs, sans transfert de données, avec interface graphique. Aussi, les résultats peuvent être exporté sirectement en notebook jupyter sur github. Voici un exemple de résultats présenté avec jupyter sur github :
+
+https://github.com/meitnerium/MEDYS-G/blob/observable/input_exemple/CO2/pdt_100_nper_2/11_MO/Analyse.ipynb
+
+Voici la description sur le site de l'alliance: 
 
 https://docs.alliancecan.ca/wiki/JupyterNotebook
 
