@@ -11,6 +11,7 @@ Par contre, la documentation est désuète. Je recopie la méthodologie que j'ai
     --> salloc --time=8:0:0 --ntasks=1 --cpus-per-task=2 --mem-per-cpu=1024M --account=def-fdion srun $VIRTUAL_ENV/bin/notebook.sh
 
 Dont la sortie est :
+
     salloc: Pending job allocation 40961334
     salloc: job 40961334 queued and waiting for resources
     salloc: job 40961334 has been allocated resources
@@ -30,7 +31,8 @@ Dont la sortie est :
 
 La commande demande un nœud de calcul pour 8 heures, avec 2 cœurs et 2Go de RAM (1Go par cœur). Une fois cette tâche lancé, il faut créer un tunnel SSH. Sur un ordinateur local, il faut lancer la commande suivante en Linux ou dans un terminal local en utilisant mobaxterm sous windows :
 
---> ssh -L 8888:[cdr767.int.cedar.computecanada.ca:8888](http://cdr767.int.cedar.computecanada.ca:8888/) [fdion@cedar.computecanada.ca](mailto:fdion@cedar.computecanada.ca)
+    --> ssh -L 8888:[cdr767.int.cedar.computecanada.ca:8888](http://cdr767.int.cedar.computecanada.ca:8888/) [fdion@cedar.computecanada.ca] 
+   (mailto:fdion@cedar.computecanada.ca)
 
 L'information en rouge provient de la sortie de la commande précédente. On peut maintenant lancer un surfeur web (par exemple google chrome) en utilisant l'adresse :
 
