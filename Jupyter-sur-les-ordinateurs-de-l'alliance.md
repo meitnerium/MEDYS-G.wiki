@@ -38,8 +38,4 @@ L'information en rouge provient de la sortie de la commande précédente. On peu
 
     http://127.0.0.1:8888/?token=d242a7d13fd9fb1d08e6479f494ae1d8f5664821cca5d637
 
-L'information en bleu provient de la sortie de la commande salloc. 
-
-Voici un exemple d'analyse effectué dans le répertoire input_exemple/H2/H2_2D/E0_test_ttnd_R05 :
-
-image.png
+L'information du token provient de la sortie de la commande salloc. 
