@@ -31,8 +31,7 @@ Dont la sortie est :
 
 La commande demande un nœud de calcul pour 8 heures, avec 2 cœurs et 2Go de RAM (1Go par cœur). Une fois cette tâche lancé, il faut créer un tunnel SSH. Sur un ordinateur local, il faut lancer la commande suivante en Linux ou dans un terminal local en utilisant mobaxterm sous windows :
 
-    --> ssh -L 8888:[cdr767.int.cedar.computecanada.ca:8888](http://cdr767.int.cedar.computecanada.ca:8888/) [fdion@cedar.computecanada.ca] 
-   (mailto:fdion@cedar.computecanada.ca)
+    --> ssh -L 8888:cdr767.int.cedar.computecanada.ca:8888 username@cedar.computecanada.ca
 
 L'information en rouge provient de la sortie de la commande précédente. On peut maintenant lancer un surfeur web (par exemple google chrome) en utilisant l'adresse :
 
