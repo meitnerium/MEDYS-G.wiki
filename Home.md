@@ -8,6 +8,6 @@ Exemple of latex style equation in this wiki
 
 Compilation et exécution: 
 
-La compilation est similaire à la version MEDYSPW, veuillez suivre les indications à la page suivante :
+La compilation et l'exécution est similaire à la version MEDYSPW, veuillez suivre les indications à la page suivante :
 
 https://github.com/meitnerium/MEDYS-PW/wiki
