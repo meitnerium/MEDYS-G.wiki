@@ -6,8 +6,9 @@ Voici la description sur le site de l'alliance:
 
 https://docs.alliancecan.ca/wiki/JupyterNotebook
 
-Par contre, la documentation est désuète. Je recopie la méthodologie que j'ai utilisé ici dans le cas ou un autre utilisateur aimerait la suivre. Dans le répertoire input_exemple, j'ai lancé la commande suivante :
+Par contre, la documentation est désuète. Je recopie la méthodologie que j'ai utilisé ici dans le cas ou un autre utilisateur aimerait la suivre. Dans le répertoire input_exemple, j'ai lancé les commandes suivantes :
 
+    --> module load  ipython-kernel/3.8
     --> salloc --time=8:0:0 --ntasks=1 --cpus-per-task=2 --mem-per-cpu=1024M --account=def-fdion srun jupyter-notebook
 
 Dont la sortie est :
